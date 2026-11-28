@@ -188,10 +188,12 @@ elif not st.session_state.submitted:
                 st.markdown("---")
                 st.markdown(f"### 📌 {current_section}")
             st.markdown(f"**Q{q['id']}. {q['question']}**")
+            
+            # Yahan "-- Select --" hata diya gaya hai, index=None kiya gaya hai
             st.radio(
                 label=f"options_{q['id']}",
-                options=["-- Select --"] + q["options"],
-                index=0,
+                options=q["options"],
+                index=None,
                 key=f"q_{q['id']}",
                 label_visibility="collapsed",
             )
@@ -205,9 +207,9 @@ elif not st.session_state.submitted:
         correct = wrong = unattempted = 0
 
         for q in questions:
-            ua = st.session_state.get(f"q_{q['id']}", "-- Select --")
+            ua = st.session_state.get(f"q_{q['id']}", None)
             final_answers[q["id"]] = ua
-            if ua is None or ua == "-- Select --":
+            if ua is None:
                 unattempted += 1
             elif ua == q["answer"]:
                 correct += 1
@@ -263,10 +265,11 @@ else:
     st.subheader("📖 Detailed Review")
 
     for q in questions:
-        ua = st.session_state.final_answers.get(q["id"], "-- Select --")
+        ua = st.session_state.final_answers.get(q["id"], None)
+        
         if ua == q["answer"]:
             status = "✅"
-        elif ua in (None, "-- Select --"):
+        elif ua is None:
             status = "⚪"
         else:
             status = "❌"
@@ -281,7 +284,7 @@ else:
                 else:
                     st.markdown(f"- {opt}")
 
-            if ua in (None, "-- Select --"):
+            if ua is None:
                 st.markdown("**Your Answer:** ⚪ Not Attempted")
             elif ua == q["answer"]:
                 st.markdown(f"**Your Answer:** ✅ {ua}")
