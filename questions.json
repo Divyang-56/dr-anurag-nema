@@ -1,0 +1,1302 @@
+[
+  {
+    "id": 1,
+    "section": "Wheat: Structure and Composition",
+    "question": "Which option gives the correct sequence of wheat kernel layers from the outside inwards?",
+    "options": [
+      "Pericarp, seed coat (testa), hyaline layer, aleurone layer, starchy endosperm",
+      "Seed coat, pericarp, aleurone layer, hyaline layer, starchy endosperm",
+      "Aleurone layer, pericarp, seed coat, hyaline layer, starchy endosperm",
+      "Hyaline layer, pericarp, seed coat, aleurone layer, starchy endosperm"
+    ],
+    "answer": "Pericarp, seed coat (testa), hyaline layer, aleurone layer, starchy endosperm",
+    "explanation": "The wheat caryopsis has, from outside inward, the pericarp (several layers), the seed coat or testa, a thin hyaline layer, a single aleurone layer, and the starchy endosperm enclosing the germ."
+  },
+  {
+    "id": 2,
+    "section": "Wheat: Structure and Composition",
+    "question": "The A-type and B-type starch granules of wheat endosperm are distinguished mainly by:",
+    "options": [
+      "Size and time of formation, A-type being large lenticular granules formed early and B-type small spherical granules formed later",
+      "Amylose content only, B-type granules being completely waxy",
+      "Their solubility in water at 25 degrees C",
+      "Their protein content, A-type granules being protein-coated"
+    ],
+    "answer": "Size and time of formation, A-type being large lenticular granules formed early and B-type small spherical granules formed later",
+    "explanation": "Wheat starch is bimodal: large lenticular A-granules (10-40 micrometres) form early in grain filling, while small spherical B-granules (below 10 micrometres) form later; they differ in composition and pasting behaviour."
+  },
+  {
+    "id": 3,
+    "section": "Wheat: Structure and Composition",
+    "question": "The non-starch polysaccharide that contributes most to the water absorption of wheat flour and to dough stickiness is:",
+    "options": [
+      "Arabinoxylan (pentosan)",
+      "Cellulose",
+      "Beta-glucan",
+      "Pectin"
+    ],
+    "answer": "Arabinoxylan (pentosan)",
+    "explanation": "Wheat flour arabinoxylans (about 2-3% of flour) absorb many times their weight of water; the water-unextractable fraction swells strongly and causes dough stickiness, while the soluble fraction affects dough rheology."
+  },
+  {
+    "id": 4,
+    "section": "Wheat: Structure and Composition",
+    "question": "In the Osborne solubility classification of wheat proteins, gliadin is extracted by:",
+    "options": [
+      "70% aqueous ethanol",
+      "Dilute alkali",
+      "Distilled water",
+      "10% sodium chloride solution"
+    ],
+    "answer": "70% aqueous ethanol",
+    "explanation": "Osborne's fractions are albumins (water), globulins (salt solution), prolamins or gliadin (70% ethanol) and glutelins or glutenin (dilute acid or alkali)."
+  },
+  {
+    "id": 5,
+    "section": "Wheat: Structure and Composition",
+    "question": "Damaged starch in wheat flour is technologically important because it:",
+    "options": [
+      "Is far more susceptible to alpha-amylase attack and absorbs several times more water than intact starch",
+      "Is completely resistant to amylase and reduces gas production",
+      "Has a much higher amylose content than intact starch",
+      "Cannot be gelatinised at any temperature"
+    ],
+    "answer": "Is far more susceptible to alpha-amylase attack and absorbs several times more water than intact starch",
+    "explanation": "Mechanical damage during milling disrupts the granule, greatly increasing water absorption and enzymatic susceptibility; a moderate level (about 5-8% of flour) is desirable for yeast fermentation."
+  },
+  {
+    "id": 6,
+    "section": "Wheat: Structure and Composition",
+    "question": "In commercial wheat flour specifications, ash content is used as an index of:",
+    "options": [
+      "The degree of bran contamination and hence the effective extraction rate",
+      "The gluten strength of the flour",
+      "The alpha-amylase activity of the flour",
+      "The particle size of the flour"
+    ],
+    "answer": "The degree of bran contamination and hence the effective extraction rate",
+    "explanation": "Bran is far richer in minerals than endosperm, so flour ash rises with extraction rate; ash is therefore used as a rapid indicator of refinement and bran contamination."
+  },
+  {
+    "id": 7,
+    "section": "Wheat: Structure and Composition",
+    "question": "A falling number value of about 100 s in a wheat flour sample indicates:",
+    "options": [
+      "Excessive alpha-amylase activity, typically associated with pre-harvest sprouting",
+      "Extremely low alpha-amylase activity and a very stiff paste",
+      "Exceptionally strong gluten and high water absorption",
+      "Excessive damaged starch produced during milling"
+    ],
+    "answer": "Excessive alpha-amylase activity, typically associated with pre-harvest sprouting",
+    "explanation": "The falling number decreases as amylase activity increases, because the starch paste is liquefied faster; values below about 200 s indicate sprout damage and poor baking quality."
+  },
+  {
+    "id": 8,
+    "section": "Wheat: Structure and Composition",
+    "question": "The Brabender farinograph is used primarily to measure:",
+    "options": [
+      "Water absorption and mixing tolerance of a dough",
+      "Extensibility and resistance to extension of a dough",
+      "Amylograph peak viscosity of flour slurries",
+      "Particle size distribution of flour"
+    ],
+    "answer": "Water absorption and mixing tolerance of a dough",
+    "explanation": "The farinograph records dough resistance to mixing and yields water absorption, development time, stability and degree of softening; the extensograph measures extensibility and resistance to extension."
+  },
+  {
+    "id": 9,
+    "section": "Wheat: Structure and Composition",
+    "question": "The characteristic yellow colour of durum wheat semolina and pasta is due mainly to:",
+    "options": [
+      "Lutein and other xanthophyll carotenoids",
+      "Beta-carotene",
+      "Riboflavin",
+      "Anthocyanins"
+    ],
+    "answer": "Lutein and other xanthophyll carotenoids",
+    "explanation": "Durum wheat contains lutein as the predominant carotenoid; lipoxygenase activity during pasta making can bleach this colour, which is why bleaching is minimised."
+  },
+  {
+    "id": 10,
+    "section": "Wheat: Structure and Composition",
+    "question": "A vitreous (steely) wheat kernel is one in which:",
+    "options": [
+      "Starch granules are tightly packed in a continuous protein matrix, leaving few air spaces",
+      "Air spaces are numerous, giving an opaque chalky appearance",
+      "The bran is unusually thick and lignified",
+      "The germ occupies more than half of the kernel"
+    ],
+    "answer": "Starch granules are tightly packed in a continuous protein matrix, leaving few air spaces",
+    "explanation": "Vitreousness results from close packing of starch and protein with little interstitial air, giving a translucent, hard kernel; floury or mealy kernels have many air spaces and light scattering."
+  },
+  {
+    "id": 11,
+    "section": "Wheat: Structure and Composition",
+    "question": "The cell walls of the wheat aleurone layer consist predominantly of:",
+    "options": [
+      "Arabinoxylan and beta-glucan with ferulic acid cross-links",
+      "Cellulose and lignin only",
+      "Pectin and galactomannan",
+      "Chitin and chitosan"
+    ],
+    "answer": "Arabinoxylan and beta-glucan with ferulic acid cross-links",
+    "explanation": "Aleurone cell walls are thick, rich in arabinoxylan and beta-glucan, and are extensively cross-linked through ferulic acid dehydrodimers, which restricts digestion and binds phenolic antioxidants."
+  },
+  {
+    "id": 12,
+    "section": "Wheat: Structure and Composition",
+    "question": "Two wheat flours have similar total protein content but give very different loaf volumes. This is best explained by differences in:",
+    "options": [
+      "The composition and size distribution of gluten proteins, particularly HMW glutenin subunits and the glutenin-to-gliadin ratio",
+      "The ash content of the flours",
+      "The total starch content of the flours",
+      "The moisture content of the flours"
+    ],
+    "answer": "The composition and size distribution of gluten proteins, particularly HMW glutenin subunits and the glutenin-to-gliadin ratio",
+    "explanation": "Breadmaking quality depends strongly on gluten protein quality rather than quantity; high molecular weight glutenin subunits and a favourable glutenin-to-gliadin balance give stronger, more extensible doughs."
+  },
+  {
+    "id": 13,
+    "section": "Rice: Structure and Composition",
+    "question": "The rice husk that is removed during dehusking consists mainly of:",
+    "options": [
+      "Lemma and palea, the floral bracts enclosing the caryopsis",
+      "Pericarp and seed coat",
+      "Aleurone and subaleurone layers",
+      "The germ and scutellum"
+    ],
+    "answer": "Lemma and palea, the floral bracts enclosing the caryopsis",
+    "explanation": "Paddy is a covered caryopsis; the husk comprises the lemma and palea, which are tough, siliceous structures contributing about 20% of paddy weight."
+  },
+  {
+    "id": 14,
+    "section": "Rice: Structure and Composition",
+    "question": "Rice bran obtained during milling is composed of:",
+    "options": [
+      "Pericarp, seed coat, aleurone layer, germ and some adhering endosperm",
+      "Aleurone layer only",
+      "Pericarp only",
+      "Husk and germ"
+    ],
+    "answer": "Pericarp, seed coat, aleurone layer, germ and some adhering endosperm",
+    "explanation": "The bran fraction from rice milling contains pericarp, testa, aleurone, germ and a little endosperm; it is rich in oil, fibre, B-vitamins and phytochemicals such as oryzanol."
+  },
+  {
+    "id": 15,
+    "section": "Rice: Structure and Composition",
+    "question": "Full-fat rice bran contains approximately what percentage of oil?",
+    "options": [
+      "15-20%",
+      "5-8%",
+      "30-35%",
+      "1-3%"
+    ],
+    "answer": "15-20%",
+    "explanation": "Rice bran contains about 15-20% oil, rich in oleic and linoleic acids, tocopherols, tocotrienols and gamma-oryzanol, but it must be stabilised quickly to prevent lipolytic rancidity."
+  },
+  {
+    "id": 16,
+    "section": "Rice: Structure and Composition",
+    "question": "Rice varieties with intermediate amylose content (about 20-25%) typically cook to give:",
+    "options": [
+      "Fluffy, moderately firm and separate grains",
+      "An extremely sticky, glutinous mass",
+      "Very dry, hard and non-cohesive grains",
+      "Grains that fail to gelatinise on cooking"
+    ],
+    "answer": "Fluffy, moderately firm and separate grains",
+    "explanation": "Intermediate amylose rice gives dry, fluffy, well-separated grains on cooking, which is preferred for most table rice; low amylose rice is sticky and high amylose rice cooks dry and hard."
+  },
+  {
+    "id": 17,
+    "section": "Rice: Structure and Composition",
+    "question": "The gel consistency test for rice measures:",
+    "options": [
+      "The extent of flow of a cold cooked rice paste in a horizontal tube, which reflects cooked rice softness",
+      "The viscosity of a hot starch slurry in an amylograph",
+      "The water absorption of milled rice during soaking",
+      "The protein content of the grain"
+    ],
+    "answer": "The extent of flow of a cold cooked rice paste in a horizontal tube, which reflects cooked rice softness",
+    "explanation": "Gel consistency classifies rice as hard, medium or soft based on the length of flow of a cold paste; it is closely related to amylose content and cooking texture."
+  },
+  {
+    "id": 18,
+    "section": "Rice: Structure and Composition",
+    "question": "Ageing of paddy during storage typically results in:",
+    "options": [
+      "Firmer cooked rice with reduced stickiness, owing to starch-lipid complexation and changes in protein and cell wall components",
+      "Softer, stickier cooked rice",
+      "Complete loss of amylose",
+      "Conversion of amylopectin into amylose"
+    ],
+    "answer": "Firmer cooked rice with reduced stickiness, owing to starch-lipid complexation and changes in protein and cell wall components",
+    "explanation": "Ageing increases cooked rice firmness, reduces stickiness, raises water absorption and improves head rice yield; starch-lipid complexation and protein disulphide changes are implicated."
+  },
+  {
+    "id": 19,
+    "section": "Rice: Structure and Composition",
+    "question": "Milled rice kernels develop fissures and break during milling or handling mainly because:",
+    "options": [
+      "Rapid moisture absorption or desorption creates steep moisture gradients and internal tensile stresses",
+      "The amylose content is too low",
+      "The protein content is too high",
+      "The bran layer is too thick"
+    ],
+    "answer": "Rapid moisture absorption or desorption creates steep moisture gradients and internal tensile stresses",
+    "explanation": "Because rice is hygroscopic and a poor heat conductor, fast wetting or drying generates differential swelling or shrinkage of kernel regions, producing fissures and broken grains."
+  },
+  {
+    "id": 20,
+    "section": "Rice: Structure and Composition",
+    "question": "Brown rice differs from milled white rice chiefly in that it retains:",
+    "options": [
+      "The bran layers and germ, and therefore more fibre, B-vitamins, minerals and oil",
+      "Only the aleurone layer and no germ",
+      "The husk and the pericarp",
+      "Only the embryo and no pericarp"
+    ],
+    "answer": "The bran layers and germ, and therefore more fibre, B-vitamins, minerals and oil",
+    "explanation": "Brown rice is dehulled but not polished, retaining pericarp, seed coat, aleurone and germ, which supply fibre, gamma-oryzanol, tocopherols, B-vitamins and minerals."
+  },
+  {
+    "id": 21,
+    "section": "Rice: Structure and Composition",
+    "question": "Broken rice obtained as a by-product of rice milling is most commonly used for:",
+    "options": [
+      "Brewing, manufacture of rice flour and traditional fermented foods, and as a source of starch for industrial use",
+      "Direct human consumption as whole table rice",
+      "Production of rice bran oil",
+      "Manufacture of rice husk ash"
+    ],
+    "answer": "Brewing, manufacture of rice flour and traditional fermented foods, and as a source of starch for industrial use",
+    "explanation": "Broken kernels are cheaper, cook faster and give good flour and starch, and are used in brewing adjuncts, breakfast cereals, infant foods and fermented products such as idli rava."
+  },
+  {
+    "id": 22,
+    "section": "Rice: Structure and Composition",
+    "question": "The red colour of red rice is attributable to:",
+    "options": [
+      "Proanthocyanidins (condensed tannins) in the pericarp",
+      "Anthocyanins in the aleurone",
+      "Carotenoid pigments in the endosperm",
+      "Chlorophyll retained in the bran"
+    ],
+    "answer": "Proanthocyanidins (condensed tannins) in the pericarp",
+    "explanation": "Red rice kernels accumulate proanthocyanidins in the pericarp, whereas black or purple rice accumulates anthocyanins, mainly cyanidin-3-glucoside, in the aleurone and pericarp."
+  },
+  {
+    "id": 23,
+    "section": "Rice: Structure and Composition",
+    "question": "The gelatinisation temperature range of rice starch is approximately:",
+    "options": [
+      "65-80 degrees C",
+      "45-50 degrees C",
+      "85-95 degrees C",
+      "35-40 degrees C"
+    ],
+    "answer": "65-80 degrees C",
+    "explanation": "Rice starch typically gelatinises between about 65 and 80 degrees C; waxy rice generally has a slightly lower range than high-amylose rice."
+  },
+  {
+    "id": 24,
+    "section": "Barley, Oats, Maize and Millets",
+    "question": "In barley, beta-glucan is concentrated mainly in:",
+    "options": [
+      "The cell walls of the aleurone layer and starchy endosperm",
+      "The husk (lemma and palea)",
+      "The germ (embryo)",
+      "The crease region only"
+    ],
+    "answer": "The cell walls of the aleurone layer and starchy endosperm",
+    "explanation": "Barley beta-glucan is a cell wall polysaccharide, most concentrated in the aleurone and endosperm walls; it causes high wort viscosity in brewing and confers cholesterol-lowering benefits in food."
+  },
+  {
+    "id": 25,
+    "section": "Barley, Oats, Maize and Millets",
+    "question": "During malting, barley is steeped to approximately what moisture content before germination begins?",
+    "options": [
+      "42-48%",
+      "20-25%",
+      "55-60%",
+      "12-15%"
+    ],
+    "answer": "42-48%",
+    "explanation": "Steeping raises grain moisture to about 42-48%, which activates the aleurone and embryo and permits synthesis of hydrolytic enzymes during germination."
+  },
+  {
+    "id": 26,
+    "section": "Barley, Oats, Maize and Millets",
+    "question": "Kilning of green malt is carried out primarily to:",
+    "options": [
+      "Dry the malt, terminate germination and develop colour and flavour while preserving as much enzyme activity as possible",
+      "Increase the moisture content for storage",
+      "Remove the husk from the kernel",
+      "Convert amylopectin into amylose"
+    ],
+    "answer": "Dry the malt, terminate germination and develop colour and flavour while preserving as much enzyme activity as possible",
+    "explanation": "Kilning progressively reduces moisture and stops germination; controlled temperature programmes favour either high enzyme retention (for distilling malt) or colour and flavour development (for speciality malts)."
+  },
+  {
+    "id": 27,
+    "section": "Barley, Oats, Maize and Millets",
+    "question": "Normal (non-waxy) barley starch contains approximately:",
+    "options": [
+      "20-30% amylose and 70-80% amylopectin",
+      "0-2% amylose and 98-100% amylopectin",
+      "45-55% amylose and 45-55% amylopectin",
+      "60-70% amylose and 30-40% amylopectin"
+    ],
+    "answer": "20-30% amylose and 70-80% amylopectin",
+    "explanation": "Normal barley starch resembles other cereal starches with about 20-30% amylose; the waxy mutant is essentially amylose-free and the high-amylose mutant contains 40-50% amylose."
+  },
+  {
+    "id": 28,
+    "section": "Barley, Oats, Maize and Millets",
+    "question": "The beta-glucan content of oat groats is typically:",
+    "options": [
+      "4-6%",
+      "0.5-1%",
+      "12-15%",
+      "20-25%"
+    ],
+    "answer": "4-6%",
+    "explanation": "Oats contain about 4-6% beta-glucan, higher than most cereals except barley; the European Food Safety Authority recognises 3 g of oat beta-glucan per day as lowering blood cholesterol."
+  },
+  {
+    "id": 29,
+    "section": "Barley, Oats, Maize and Millets",
+    "question": "Oat groats are obtained by removing:",
+    "options": [
+      "The hull, that is the lemma and palea",
+      "The bran layers only",
+      "The germ only",
+      "The aleurone layer only"
+    ],
+    "answer": "The hull, that is the lemma and palea",
+    "explanation": "Dehulling removes the tough lemma and palea (about 25-30% of grain weight) to give the groat, which is then kilned, cut and flaked."
+  },
+  {
+    "id": 30,
+    "section": "Barley, Oats, Maize and Millets",
+    "question": "The usual process sequence for manufacturing rolled oats is:",
+    "options": [
+      "Cleaning, dehulling, kilning, cutting, steaming, flaking, drying and cooling",
+      "Cleaning, malting, kilning, milling and sieving",
+      "Cleaning, steeping in sulphur dioxide, degermination and drying",
+      "Cleaning, parboiling, polishing and grading"
+    ],
+    "answer": "Cleaning, dehulling, kilning, cutting, steaming, flaking, drying and cooling",
+    "explanation": "Kilning stabilises lipids and develops flavour, cutting reduces groats to uniform size, steaming plasticises the groat before flaking, and drying and cooling set the flake structure."
+  },
+  {
+    "id": 31,
+    "section": "Barley, Oats, Maize and Millets",
+    "question": "Which fraction of the maize kernel contains the highest concentration of oil, protein and minerals?",
+    "options": [
+      "Germ",
+      "Starchy endosperm",
+      "Pericarp",
+      "Tip cap"
+    ],
+    "answer": "Germ",
+    "explanation": "The maize germ is about 10-12% of kernel weight but contains 35-45% oil, high-quality protein, minerals and vitamins, so its removal in milling affects both oil recovery and flour stability."
+  },
+  {
+    "id": 32,
+    "section": "Barley, Oats, Maize and Millets",
+    "question": "The horny (vitreous) endosperm of maize is harder than the floury endosperm because:",
+    "options": [
+      "Its starch granules are embedded in a dense, continuous protein matrix with very few air spaces",
+      "It contains almost no protein",
+      "It has a much higher moisture content",
+      "Its starch is entirely amylopectin"
+    ],
+    "answer": "Its starch granules are embedded in a dense, continuous protein matrix with very few air spaces",
+    "explanation": "In horny endosperm, a continuous zein-rich protein matrix surrounds tightly packed polygonal starch granules; the floury region has a discontinuous matrix, rounder granules and air spaces causing opacity."
+  },
+  {
+    "id": 33,
+    "section": "Barley, Oats, Maize and Millets",
+    "question": "Normal dent maize starch typically contains about:",
+    "options": [
+      "27% amylose and 73% amylopectin",
+      "2% amylose and 98% amylopectin",
+      "50% amylose and 50% amylopectin",
+      "70% amylose and 30% amylopectin"
+    ],
+    "answer": "27% amylose and 73% amylopectin",
+    "explanation": "Normal maize starch has about 27% amylose; waxy maize has essentially none and amylomaize varieties contain 50-70% amylose."
+  },
+  {
+    "id": 34,
+    "section": "Barley, Oats, Maize and Millets",
+    "question": "Maize steep liquor obtained during wet milling is used mainly as:",
+    "options": [
+      "A nutrient source in fermentation media and as a feed ingredient",
+      "A source of edible oil",
+      "A source of food-grade starch",
+      "A leavening agent in bakery products"
+    ],
+    "answer": "A nutrient source in fermentation media and as a feed ingredient",
+    "explanation": "Steep liquor is rich in soluble proteins, amino acids, vitamins and minerals; it is concentrated and used in antibiotic fermentation media and in animal feed as a source of unidentified growth factors."
+  },
+  {
+    "id": 35,
+    "section": "Barley, Oats, Maize and Millets",
+    "question": "The seed coat of finger millet (ragi) is especially rich in:",
+    "options": [
+      "Polyphenols, dietary fibre and minerals including calcium",
+      "Beta-carotene and fat",
+      "Gluten and gliadin",
+      "Silica and lignin only"
+    ],
+    "answer": "Polyphenols, dietary fibre and minerals including calcium",
+    "explanation": "The finger millet seed coat holds much of the calcium, iron, fibre and phenolic antioxidants; decortication improves appearance and palatability but removes these nutrients."
+  },
+  {
+    "id": 36,
+    "section": "Barley, Oats, Maize and Millets",
+    "question": "Kafirin, the prolamin of sorghum, is located in:",
+    "options": [
+      "Protein bodies of the endosperm, where it becomes cross-linked and poorly digestible after cooking",
+      "The pericarp only",
+      "The germ only",
+      "The seed coat"
+    ],
+    "answer": "Protein bodies of the endosperm, where it becomes cross-linked and poorly digestible after cooking",
+    "explanation": "Kafirin is stored in protein bodies and forms disulphide cross-links during cooking, resisting digestion; this reduces the protein quality of sorghum unless it is processed by germination, fermentation or extrusion."
+  },
+  {
+    "id": 37,
+    "section": "Barley, Oats, Maize and Millets",
+    "question": "Pearl millet flour develops rancidity rapidly on storage mainly because:",
+    "options": [
+      "Its relatively large germ is rich in oil and contains active lipase",
+      "It contains a high level of gluten",
+      "It has a very high amylose content",
+      "It contains large amounts of beta-glucan"
+    ],
+    "answer": "Its relatively large germ is rich in oil and contains active lipase",
+    "explanation": "Pearl millet has a large oil-rich germ (about 5-7% oil in the grain) and active lipolytic enzymes, so free fatty acids and rancid off-flavours develop quickly unless the grain is heat stabilised or milled fresh."
+  },
+  {
+    "id": 38,
+    "section": "Barley, Oats, Maize and Millets",
+    "question": "Which of the following is NOT a millet?",
+    "options": [
+      "Triticale",
+      "Kodo millet",
+      "Barnyard millet",
+      "Foxtail millet"
+    ],
+    "answer": "Triticale",
+    "explanation": "Triticale is an artificial intergeneric hybrid of wheat (Triticum) and rye (Secale), whereas kodo, barnyard, foxtail, proso, finger and pearl millets are small-seeded millet species."
+  },
+  {
+    "id": 39,
+    "section": "Anti-nutritional Factors in Grains and Oilseeds",
+    "question": "Phytic acid is correctly described as:",
+    "options": [
+      "Myo-inositol 1,2,3,4,5,6-hexakis(dihydrogen phosphate)",
+      "A polymeric fructose derivative",
+      "A triterpenoid glycoside",
+      "A flavan-3-ol polymer"
+    ],
+    "answer": "Myo-inositol 1,2,3,4,5,6-hexakis(dihydrogen phosphate)",
+    "explanation": "Phytic acid is the hexaphosphate ester of myo-inositol; at physiological pH it is highly negatively charged and chelates multivalent cations, forming insoluble salts."
+  },
+  {
+    "id": 40,
+    "section": "Anti-nutritional Factors in Grains and Oilseeds",
+    "question": "The inhibitory effect of phytate on iron absorption is greatest when:",
+    "options": [
+      "The phytate-to-iron molar ratio is high and no absorption enhancers such as ascorbic acid are present",
+      "The phytate-to-iron molar ratio is very low",
+      "Ascorbic acid is consumed together with the meal",
+      "The meal contains large amounts of meat protein"
+    ],
+    "answer": "The phytate-to-iron molar ratio is high and no absorption enhancers such as ascorbic acid are present",
+    "explanation": "Phytate forms insoluble iron complexes in the intestine; the inhibitory effect depends on the molar ratio of phytate to iron and is counteracted by enhancers such as ascorbic acid, meat and fish."
+  },
+  {
+    "id": 41,
+    "section": "Anti-nutritional Factors in Grains and Oilseeds",
+    "question": "Phytases used in food and feed processing are classified as 3-phytase or 6-phytase depending on:",
+    "options": [
+      "The position of the first phosphate group hydrolysed on the inositol ring",
+      "The optimum pH of the enzyme",
+      "The metal ion required as cofactor",
+      "The source organism of the enzyme"
+    ],
+    "answer": "The position of the first phosphate group hydrolysed on the inositol ring",
+    "explanation": "3-Phytases initiate dephosphorylation at the D-3 position and 6-phytases at the D-6 position of myo-inositol hexaphosphate; the classification is purely positional, although most commercial phytases are 6-phytases of fungal origin."
+  },
+  {
+    "id": 42,
+    "section": "Anti-nutritional Factors in Grains and Oilseeds",
+    "question": "Hydrolysable tannins differ from condensed tannins in that hydrolysable tannins:",
+    "options": [
+      "Are esters of gallic acid or ellagic acid with a sugar core and are hydrolysed by acid or alkali",
+      "Are polymers of flavan-3-ols that resist hydrolysis",
+      "Are always of lower molecular weight than 500 Da",
+      "Do not bind proteins at all"
+    ],
+    "answer": "Are esters of gallic acid or ellagic acid with a sugar core and are hydrolysed by acid or alkali",
+    "explanation": "Hydrolysable tannins are gallotannins or ellagitannins based on a polyol core; condensed tannins (proanthocyanidins) are flavan-3-ol polymers that yield anthocyanidins on acid-butanol treatment."
+  },
+  {
+    "id": 43,
+    "section": "Anti-nutritional Factors in Grains and Oilseeds",
+    "question": "Condensed tannins in sorghum are commonly estimated by:",
+    "options": [
+      "The vanillin-hydrochloric acid colorimetric method or the acid-butanol assay",
+      "The Kjeldahl method",
+      "The falling number test",
+      "The urease test"
+    ],
+    "answer": "The vanillin-hydrochloric acid colorimetric method or the acid-butanol assay",
+    "explanation": "Vanillin reacts with the terminal flavan-3-ol units of proanthocyanidins to give a coloured product; the acid-butanol assay measures anthocyanidin release and is more specific for condensed tannins."
+  },
+  {
+    "id": 44,
+    "section": "Anti-nutritional Factors in Grains and Oilseeds",
+    "question": "The Bowman-Birk inhibitor of soybean is unusual among protease inhibitors because:",
+    "options": [
+      "It has two independent reactive sites and inhibits both trypsin and chymotrypsin simultaneously",
+      "It inhibits only chymotrypsin",
+      "It is a carbohydrate rather than a protein",
+      "It is active only above pH 10"
+    ],
+    "answer": "It has two independent reactive sites and inhibits both trypsin and chymotrypsin simultaneously",
+    "explanation": "The Bowman-Birk inhibitor is a small double-headed protein with distinct reactive sites for trypsin and chymotrypsin, and its seven disulphide bonds make it more heat stable than the Kunitz inhibitor."
+  },
+  {
+    "id": 45,
+    "section": "Anti-nutritional Factors in Grains and Oilseeds",
+    "question": "Phytohaemagglutinin of red kidney bean agglutinates erythrocytes by:",
+    "options": [
+      "Binding terminal galactose and N-acetylgalactosamine residues on cell surface glycoproteins",
+      "Hydrolysing membrane phospholipids",
+      "Chelating calcium in the membrane",
+      "Oxidising membrane thiol groups"
+    ],
+    "answer": "Binding terminal galactose and N-acetylgalactosamine residues on cell surface glycoproteins",
+    "explanation": "PHA is a lectin with sugar-binding sites specific for galactose-type residues; by cross-linking surface glycoconjugates it agglutinates cells and also interferes with intestinal epithelial function."
+  },
+  {
+    "id": 46,
+    "section": "Anti-nutritional Factors in Grains and Oilseeds",
+    "question": "Dhurrin, present in sorghum, releases which toxic compound on enzymatic hydrolysis?",
+    "options": [
+      "Hydrogen cyanide",
+      "Oxalic acid",
+      "Goitrin",
+      "Gossypol"
+    ],
+    "answer": "Hydrogen cyanide",
+    "explanation": "Dhurrin is a cyanogenic glycoside that is hydrolysed by endogenous beta-glucosidase to give hydrogen cyanide (prussic acid); processing by soaking, germination, cooking or fermentation reduces the risk."
+  },
+  {
+    "id": 47,
+    "section": "Anti-nutritional Factors in Grains and Oilseeds",
+    "question": "The enzyme that hydrolyses glucosinolates in mustard and rapeseed to isothiocyanates, nitriles and goitrin is:",
+    "options": [
+      "Myrosinase (thioglucosidase)",
+      "Lipoxygenase",
+      "Phytase",
+      "Urease"
+    ],
+    "answer": "Myrosinase (thioglucosidase)",
+    "explanation": "Myrosinase, released when plant cells are disrupted, cleaves the thioglucose moiety of glucosinolates; the resulting aglycone rearranges to isothiocyanates, nitriles or goitrin depending on conditions."
+  },
+  {
+    "id": 48,
+    "section": "Anti-nutritional Factors in Grains and Oilseeds",
+    "question": "Free gossypol in cottonseed meal is most effectively detoxified by:",
+    "options": [
+      "Heating with ferrous sulphate so that gossypol binds iron and becomes unavailable",
+      "Washing with cold water alone",
+      "Adding ascorbic acid",
+      "Treating with phytase"
+    ],
+    "answer": "Heating with ferrous sulphate so that gossypol binds iron and becomes unavailable",
+    "explanation": "Ferrous ions complex with the aldehyde groups of gossypol to form an insoluble, non-absorbable complex during processing; glandless cottonseed varieties are an alternative solution."
+  },
+  {
+    "id": 49,
+    "section": "Anti-nutritional Factors in Grains and Oilseeds",
+    "question": "Soyasaponins are classified into groups A, B and E on the basis of:",
+    "options": [
+      "The structure of the aglycone (soyasapogenol) and the nature of the sugar side chains",
+      "Their molecular weight only",
+      "Their solubility in ethanol",
+      "Their amino acid composition"
+    ],
+    "answer": "The structure of the aglycone (soyasapogenol) and the nature of the sugar side chains",
+    "explanation": "Group A saponins are bisdesmosidic with sugars at two positions, group B are monodesmosidic with soyasapogenol B aglycone, and group E are the related DDMP-conjugated saponins."
+  },
+  {
+    "id": 50,
+    "section": "Anti-nutritional Factors in Grains and Oilseeds",
+    "question": "BOAA (beta-N-oxalylamino-L-alanine) of khesari dal produces neurolathyrism because it acts as:",
+    "options": [
+      "An excitotoxic agonist at non-NMDA (AMPA and kainate) glutamate receptors on motor neurons",
+      "A competitive inhibitor of acetylcholinesterase",
+      "A blocker of voltage-gated sodium channels",
+      "An inhibitor of dopa decarboxylase"
+    ],
+    "answer": "An excitotoxic agonist at non-NMDA (AMPA and kainate) glutamate receptors on motor neurons",
+    "explanation": "BOAA is a glutamate analogue that overstimulates AMPA and kainate receptors, causing excitotoxic degeneration of motor neurons and irreversible spastic paraparesis with prolonged high consumption."
+  },
+  {
+    "id": 51,
+    "section": "Anti-nutritional Factors in Grains and Oilseeds",
+    "question": "Favism after consumption of faba beans occurs only in individuals with:",
+    "options": [
+      "Glucose-6-phosphate dehydrogenase deficiency in erythrocytes",
+      "Lactose intolerance",
+      "Phenylketonuria",
+      "Vitamin B12 deficiency"
+    ],
+    "answer": "Glucose-6-phosphate dehydrogenase deficiency in erythrocytes",
+    "explanation": "Vicine and convicine release divicine and isouramil, which generate hydrogen peroxide; in G6PD-deficient erythrocytes the reducing capacity is inadequate, so oxidative haemolysis occurs."
+  },
+  {
+    "id": 52,
+    "section": "Anti-nutritional Factors in Grains and Oilseeds",
+    "question": "The raffinose family of oligosaccharides is synthesised from sucrose by:",
+    "options": [
+      "Sequential addition of galactose units donated by galactinol through galactosyltransferases",
+      "Hydrolysis of starch by amylase",
+      "Isomerisation of glucose by glucose isomerase",
+      "Condensation of fructose with galacturonic acid"
+    ],
+    "answer": "Sequential addition of galactose units donated by galactinol through galactosyltransferases",
+    "explanation": "Raffinose synthase, stachyose synthase and verbascose synthase add galactosyl units from galactinol to sucrose and the higher homologues, producing the flatulence-causing alpha-galactosides."
+  },
+  {
+    "id": 53,
+    "section": "Anti-nutritional Factors in Grains and Oilseeds",
+    "question": "Aflatoxin M1 is found in the milk of dairy animals because:",
+    "options": [
+      "Aflatoxin B1 is hydroxylated in the liver to M1, which is excreted into milk",
+      "Aflatoxin M1 is produced directly by Aspergillus in the mammary gland",
+      "Milk protein binds aflatoxin B2",
+      "M1 is formed by rumen bacteria from aflatoxin G1"
+    ],
+    "answer": "Aflatoxin B1 is hydroxylated in the liver to M1, which is excreted into milk",
+    "explanation": "Ingested aflatoxin B1 is metabolised by hepatic cytochrome P450 to the 4-hydroxylated derivative M1, which appears in milk and is used as a biomarker of exposure."
+  },
+  {
+    "id": 54,
+    "section": "Anti-nutritional Factors in Grains and Oilseeds",
+    "question": "Fumonisins, produced mainly by Fusarium verticillioides in maize, are associated with:",
+    "options": [
+      "Oesophageal cancer in humans and leukoencephalomalacia in horses",
+      "Liver cirrhosis in pigs only",
+      "Ergotism in humans",
+      "Kidney damage in poultry only"
+    ],
+    "answer": "Oesophageal cancer in humans and leukoencephalomalacia in horses",
+    "explanation": "Fumonisin B1 disrupts sphingolipid metabolism by inhibiting ceramide synthase; it causes equine leukoencephalomalacia, porcine pulmonary oedema and is linked epidemiologically to human oesophageal cancer."
+  },
+  {
+    "id": 55,
+    "section": "Anti-nutritional Factors in Grains and Oilseeds",
+    "question": "Ergot alkaloids contaminating rye and other cereals are produced by:",
+    "options": [
+      "Claviceps purpurea and related species",
+      "Aspergillus flavus",
+      "Penicillium expansum",
+      "Fusarium graminearum"
+    ],
+    "answer": "Claviceps purpurea and related species",
+    "explanation": "Claviceps species replace the grain with sclerotia (ergots) containing ergotamine and related alkaloids that cause vasoconstriction, gangrene and convulsions in humans and livestock."
+  },
+  {
+    "id": 56,
+    "section": "Anti-nutritional Factors in Grains and Oilseeds",
+    "question": "Lipoxygenase in wheat and soybean is technologically important because it:",
+    "options": [
+      "Co-oxidises carotenoid pigments and polyunsaturated fatty acids, bleaching colour and generating volatile off-flavours",
+      "Increases the carotenoid content of flour",
+      "Inhibits alpha-amylase activity",
+      "Improves dough extensibility by cross-linking gliadin"
+    ],
+    "answer": "Co-oxidises carotenoid pigments and polyunsaturated fatty acids, bleaching colour and generating volatile off-flavours",
+    "explanation": "Lipoxygenase generates lipid hydroperoxides that bleach xanthophylls and break down to beany or rancid volatiles; controlled use can improve dough bleaching and mixing tolerance, but excessive activity is undesirable."
+  },
+  {
+    "id": 57,
+    "section": "Milling of Grains",
+    "question": "Compared with traditional stone grinding, roller milling gives:",
+    "options": [
+      "Better separation of bran from endosperm with lower starch damage and more precise control of refinement",
+      "Higher starch damage and greater bran fragmentation",
+      "Complete retention of germ in the flour",
+      "Higher extraction rate with more fibre in the flour"
+    ],
+    "answer": "Better separation of bran from endosperm with lower starch damage and more precise control of refinement",
+    "explanation": "The gradual reduction system of roller milling separates bran and endosperm efficiently, producing flours of controlled refinement, whereas stone grinding crushes the whole grain and causes high starch damage."
+  },
+  {
+    "id": 58,
+    "section": "Milling of Grains",
+    "question": "The function of a purifier in a flour mill is to:",
+    "options": [
+      "Separate bran particles from semolina and middlings using air currents combined with sieving",
+      "Remove iron particles from the wheat",
+      "Reduce semolina to flour by smooth rolls",
+      "Adjust the moisture content of the wheat"
+    ],
+    "answer": "Separate bran particles from semolina and middlings using air currents combined with sieving",
+    "explanation": "Purifiers stratify the stock on oscillating sieves by air fluidisation, so lighter, flaky bran is carried away while dense endosperm particles pass on to reduction rolls."
+  },
+  {
+    "id": 59,
+    "section": "Milling of Grains",
+    "question": "Sizing rolls in a flour mill are used mainly to:",
+    "options": [
+      "Reduce large semolina to a more uniform granular size with minimal production of fine flour",
+      "Break open whole wheat kernels",
+      "Convert semolina into fine flour",
+      "Polish the finished flour"
+    ],
+    "answer": "Reduce large semolina to a more uniform granular size with minimal production of fine flour",
+    "explanation": "Sizing passages use finely fluted rolls with a small differential to cut large endosperm chunks into uniform semolina, improving the efficiency of subsequent reduction and purification."
+  },
+  {
+    "id": 60,
+    "section": "Milling of Grains",
+    "question": "The main purpose of tempering wheat before milling is to:",
+    "options": [
+      "Toughen the bran so that it flakes without shattering and mellow the endosperm for clean separation",
+      "Increase the ash content of the flour",
+      "Destroy alpha-amylase activity",
+      "Gelatinise the surface starch"
+    ],
+    "answer": "Toughen the bran so that it flakes without shattering and mellow the endosperm for clean separation",
+    "explanation": "Controlled addition of water and a resting period give the bran a leathery texture and soften the endosperm, improving separation, flour yield and colour while reducing bran specks."
+  },
+  {
+    "id": 61,
+    "section": "Milling of Grains",
+    "question": "Increasing the extraction rate of wheat flour generally results in:",
+    "options": [
+      "Higher ash, fibre and pigment content with darker colour and altered baking quality",
+      "Lower ash and higher starch content",
+      "A whiter flour with lower water absorption",
+      "Complete removal of the germ"
+    ],
+    "answer": "Higher ash, fibre and pigment content with darker colour and altered baking quality",
+    "explanation": "Higher extraction carries more bran, aleurone and germ into the flour, raising ash, fibre, fat and pigments, darkening the colour and changing water absorption and dough properties."
+  },
+  {
+    "id": 62,
+    "section": "Milling of Grains",
+    "question": "The correct sequence of operations in a modern rice mill is:",
+    "options": [
+      "Cleaning, dehusking, separation of brown rice, whitening and polishing, grading, weighing and bagging",
+      "Cleaning, parboiling, whitening, dehusking, grading and bagging",
+      "Cleaning, whitening, dehusking, polishing and bagging",
+      "Cleaning, polishing, dehusking, drying and bagging"
+    ],
+    "answer": "Cleaning, dehusking, separation of brown rice, whitening and polishing, grading, weighing and bagging",
+    "explanation": "Paddy is first cleaned and dehusked; the brown rice is separated from paddy and husk, then whitened and polished, and finally graded into head rice and brokens before weighing."
+  },
+  {
+    "id": 63,
+    "section": "Milling of Grains",
+    "question": "Rice whitening (pearling) in modern mills is accomplished by:",
+    "options": [
+      "Abrasion with emery-coated cones or by friction between grains in a rotating chamber",
+      "Corrugated break rolls running at differential speed",
+      "High-pressure water jets",
+      "Air classification"
+    ],
+    "answer": "Abrasion with emery-coated cones or by friction between grains in a rotating chamber",
+    "explanation": "Abrasive and friction whiteners progressively remove the bran layers from brown rice; excessive whitening increases breakage and losses of vitamins and lipids."
+  },
+  {
+    "id": 64,
+    "section": "Milling of Grains",
+    "question": "In Indian pulse milling, dhal recovery refers to:",
+    "options": [
+      "The percentage of split cotyledons obtained from the raw pulse during milling",
+      "The percentage of husk removed from the grain",
+      "The total weight of the milled product including husk and powder",
+      "The proportion of germ separated from the cotyledons"
+    ],
+    "answer": "The percentage of split cotyledons obtained from the raw pulse during milling",
+    "explanation": "Dhal recovery expresses the yield of marketable split cotyledons; the balance is lost as husk, powder, brokens and immature or damaged grains."
+  },
+  {
+    "id": 65,
+    "section": "Milling of Grains",
+    "question": "Excessive soaking of pulses before dhal milling is avoided because it:",
+    "options": [
+      "Softens the cotyledons and increases breakage, powder formation and storage problems",
+      "Hardens the husk excessively",
+      "Increases the oil content of the dhal",
+      "Promotes the growth of yeasts that improve flavour"
+    ],
+    "answer": "Softens the cotyledons and increases breakage, powder formation and storage problems",
+    "explanation": "Traditional pretreatment uses only a small quantity of water with oil so that the husk loosens while the cotyledons remain firm; excessive water makes the dhal fragile, reducing recovery and shelf life."
+  },
+  {
+    "id": 66,
+    "section": "Milling of Grains",
+    "question": "Dry milling of pulses into dhal involves essentially:",
+    "options": [
+      "Loosening and removing the husk, splitting the cotyledons and separating fractions by sieving and aspiration",
+      "Steeping in sulphur dioxide followed by wet grinding",
+      "Extruding the flour to texturised protein",
+      "Alkaline extraction followed by isoelectric precipitation"
+    ],
+    "answer": "Loosening and removing the husk, splitting the cotyledons and separating fractions by sieving and aspiration",
+    "explanation": "Dhal milling is a dry process of pretreatment, dehusking, splitting, and grading into dhal, husk, chuni (brokens) and powder."
+  },
+  {
+    "id": 67,
+    "section": "Milling of Grains",
+    "question": "Air classification of pulse or wheat flour separates particles on the basis of:",
+    "options": [
+      "Particle size and density, allowing production of protein-rich fine fractions and starch-rich coarse fractions",
+      "Colour differences between particles",
+      "Differences in amylose content",
+      "Magnetic susceptibility"
+    ],
+    "answer": "Particle size and density, allowing production of protein-rich fine fractions and starch-rich coarse fractions",
+    "explanation": "Fine protein-rich particles are less dense and are carried away by the air stream, while denser starch-rich particles report to the coarse fraction, enabling physical protein enrichment without chemicals."
+  },
+  {
+    "id": 68,
+    "section": "Milling of Grains",
+    "question": "Milling of wheat into maida removes approximately what proportion of the thiamine originally present in the grain?",
+    "options": [
+      "70-80%",
+      "10-20%",
+      "30-40%",
+      "95-100%"
+    ],
+    "answer": "70-80%",
+    "explanation": "Because thiamine is concentrated in the bran, aleurone and germ, milling to about 70% extraction removes roughly three-quarters or more of the thiamine, which is the basis of fortification programmes."
+  },
+  {
+    "id": 69,
+    "section": "Milling of Grains",
+    "question": "A hammer mill reduces particle size mainly by:",
+    "options": [
+      "Impact of high-speed swinging hammers against material held on a perforated screen",
+      "Shear between two smooth rolls",
+      "Attrition between two abrasive discs",
+      "Cutting by rotating knives against a fixed bed"
+    ],
+    "answer": "Impact of high-speed swinging hammers against material held on a perforated screen",
+    "explanation": "In a hammer mill the rotor hammers strike and shatter particles until they are small enough to pass the screen; screen size and rotor speed control the particle size distribution."
+  },
+  {
+    "id": 70,
+    "section": "Milling of Grains",
+    "question": "Decortication of small millets is technically difficult mainly because:",
+    "options": [
+      "The grains are very small with tightly adhering husk and friable endosperm, leading to heavy breakage",
+      "The husk is completely absent",
+      "The grains contain gluten that makes them sticky",
+      "The grains are too hard to be abraded"
+    ],
+    "answer": "The grains are very small with tightly adhering husk and friable endosperm, leading to heavy breakage",
+    "explanation": "Small kernel size makes individual abrasion difficult and increases the proportion of grains broken or over-milled, so equipment is usually scaled down and multi-pass with careful control."
+  },
+  {
+    "id": 71,
+    "section": "Pulses: Structure and Composition",
+    "question": "The seed coat of most pulses is particularly rich in:",
+    "options": [
+      "Tannins, other polyphenols and dietary fibre",
+      "Starch and amylose",
+      "Glutelin and glutenin",
+      "Oil and tocopherols"
+    ],
+    "answer": "Tannins, other polyphenols and dietary fibre",
+    "explanation": "The pulse testa is fibrous and pigmented, containing condensed tannins and other phenolics that contribute astringency and reduce protein digestibility, but also provide antioxidant activity."
+  },
+  {
+    "id": 72,
+    "section": "Pulses: Structure and Composition",
+    "question": "The major storage globulins of pulses are:",
+    "options": [
+      "Legumin (11S) and vicilin (7S)",
+      "Gliadin and glutenin",
+      "Oryzenin and avenin",
+      "Zein and kafirin"
+    ],
+    "answer": "Legumin (11S) and vicilin (7S)",
+    "explanation": "Legumin and vicilin are the salt-soluble globulins that make up most pulse protein; their proportions affect gelling, emulsifying and foaming functionality."
+  },
+  {
+    "id": 73,
+    "section": "Pulses: Structure and Composition",
+    "question": "Pulse starches typically contain amylose in the range of:",
+    "options": [
+      "30-40%",
+      "0-2%",
+      "10-15%",
+      "55-65%"
+    ],
+    "answer": "30-40%",
+    "explanation": "Pulse starches are generally higher in amylose (about 30-40%) than cereal starches, which contributes to their high gel strength, resistance to digestion and low glycaemic index."
+  },
+  {
+    "id": 74,
+    "section": "Pulses: Structure and Composition",
+    "question": "Chickpea (Bengal gram) grain typically contains approximately:",
+    "options": [
+      "18-22% protein, 55-60% carbohydrate and 4-6% fat",
+      "40% protein, 20% fat and 20% carbohydrate",
+      "8-10% protein, 75-80% carbohydrate and 1% fat",
+      "30% protein, 10% fat and 40% carbohydrate"
+    ],
+    "answer": "18-22% protein, 55-60% carbohydrate and 4-6% fat",
+    "explanation": "Chickpea is a typical pulse in composition, with about one-fifth protein, starch as the principal carbohydrate and a small but significant fat content located largely in the embryo."
+  },
+  {
+    "id": 75,
+    "section": "Pulses: Structure and Composition",
+    "question": "Mung bean is preferred for weaning foods and easily digested preparations because it has:",
+    "options": [
+      "Relatively low levels of flatulence-causing oligosaccharides and readily digestible starch and protein",
+      "A very high fat content",
+      "The highest trypsin inhibitor activity among pulses",
+      "A very thick, tannin-rich seed coat"
+    ],
+    "answer": "Relatively low levels of flatulence-causing oligosaccharides and readily digestible starch and protein",
+    "explanation": "Mung bean contains less raffinose-family oligosaccharide than most pulses, has a thin seed coat and easily digested starch, making it suitable for convalescent and infant foods."
+  },
+  {
+    "id": 76,
+    "section": "Pulses: Structure and Composition",
+    "question": "The hard-to-cook defect of pulses during storage is attributed to:",
+    "options": [
+      "Insolubilisation of pectin and phytate-mediated cross-linking in the middle lamella, limiting water uptake and cell separation",
+      "Increased starch gelatinisation during storage",
+      "Loss of protein solubility in the cotyledon",
+      "Development of a waxy cuticle on the seed coat"
+    ],
+    "answer": "Insolubilisation of pectin and phytate-mediated cross-linking in the middle lamella, limiting water uptake and cell separation",
+    "explanation": "During adverse storage, pectin methylesterase and phytate-phytase interactions cross-link cell wall polymers, reducing water absorption and cell separation, so the pulse requires very long cooking."
+  },
+  {
+    "id": 77,
+    "section": "Pulses: Structure and Composition",
+    "question": "The isoflavones genistein and daidzein of soybean are best described as:",
+    "options": [
+      "Phytoestrogenic isoflavone glycosides with antioxidant activity, converted to aglycones by fermentation or hydrolysis",
+      "Triterpenoid saponins",
+      "Protease inhibitors",
+      "Cyanogenic glycosides"
+    ],
+    "answer": "Phytoestrogenic isoflavone glycosides with antioxidant activity, converted to aglycones by fermentation or hydrolysis",
+    "explanation": "Soybean isoflavones occur mainly as malonyl and acetyl glucosides; processing and fermentation release the aglycones, which bind oestrogen receptors weakly and act as antioxidants."
+  },
+  {
+    "id": 78,
+    "section": "Pulses: Structure and Composition",
+    "question": "Pulses occupy an important place in the Indian diet mainly because they:",
+    "options": [
+      "Supply protein rich in lysine that complements cereal proteins, along with B-vitamins, minerals and fibre",
+      "Supply large amounts of vitamin C and beta-carotene",
+      "Provide gluten for leavened bread making",
+      "Are the main source of dietary fat in the Indian diet"
+    ],
+    "answer": "Supply protein rich in lysine that complements cereal proteins, along with B-vitamins, minerals and fibre",
+    "explanation": "Cereals are limiting in lysine and pulses are limiting in methionine and cysteine; combining the two, as in rice-dal or roti-dal, gives a well-balanced protein in addition to B-vitamins, minerals and fibre."
+  },
+  {
+    "id": 79,
+    "section": "Pulses: Structure and Composition",
+    "question": "The husk separated during pulse milling is used mainly as:",
+    "options": [
+      "Cattle feed and as a source of dietary fibre",
+      "A source of edible oil",
+      "A raw material for starch extraction",
+      "A human food ingredient without further treatment"
+    ],
+    "answer": "Cattle feed and as a source of dietary fibre",
+    "explanation": "Pulse husk is high in fibre and some residual protein and minerals, so it is used as ruminant feed and increasingly as a fibre ingredient after milling and cleaning."
+  },
+  {
+    "id": 80,
+    "section": "Pulses: Structure and Composition",
+    "question": "Among commonly consumed legumes, the highest trypsin inhibitor activity is found in:",
+    "options": [
+      "Soybean",
+      "Mung bean",
+      "Chickpea",
+      "Lentil"
+    ],
+    "answer": "Soybean",
+    "explanation": "Soybean contains the highest levels of Kunitz and Bowman-Birk inhibitors among food legumes, which is why adequate moist heat treatment is essential before consumption."
+  },
+  {
+    "id": 81,
+    "section": "Pulse Processing and Traditional Products",
+    "question": "Germination of pulses for 24-48 hours typically produces:",
+    "options": [
+      "Increased ascorbic acid and riboflavin, decreased phytate and oligosaccharides, and improved protein and starch digestibility",
+      "Decreased vitamin content and increased phytate",
+      "Complete destruction of all proteins",
+      "An increase in crude fat content"
+    ],
+    "answer": "Increased ascorbic acid and riboflavin, decreased phytate and oligosaccharides, and improved protein and starch digestibility",
+    "explanation": "Sprouting activates phytase, alpha-galactosidase and proteolytic enzymes and induces vitamin synthesis, so antinutrients fall while available vitamins, minerals and digestibility improve."
+  },
+  {
+    "id": 82,
+    "section": "Pulse Processing and Traditional Products",
+    "question": "Adequate boiling improves the nutritional value of pulses mainly by:",
+    "options": [
+      "Inactivating trypsin inhibitors and lectins and disrupting cell walls, making protein and starch accessible",
+      "Increasing the phytate content",
+      "Converting amylose into amylopectin",
+      "Synthesising lysine"
+    ],
+    "answer": "Inactivating trypsin inhibitors and lectins and disrupting cell walls, making protein and starch accessible",
+    "explanation": "Moist heat denatures protease inhibitors and haemagglutinins, gelatinises starch and softens cell walls, so digestibility and amino acid availability improve substantially."
+  },
+  {
+    "id": 83,
+    "section": "Pulse Processing and Traditional Products",
+    "question": "Dry roasting of Bengal gram to prepare phutana results in:",
+    "options": [
+      "Inactivation of heat-labile antinutrients and improved flavour, with some loss of available lysine through Maillard reactions",
+      "A large increase in available lysine",
+      "Complete gelatinisation of the starch",
+      "An increase in the trypsin inhibitor content"
+    ],
+    "answer": "Inactivation of heat-labile antinutrients and improved flavour, with some loss of available lysine through Maillard reactions",
+    "explanation": "Dry heat destroys trypsin inhibitors and lipoxygenase and develops characteristic roasted flavour, but browning reactions can block lysine, so severe roasting lowers protein quality."
+  },
+  {
+    "id": 84,
+    "section": "Pulse Processing and Traditional Products",
+    "question": "During repeated deep-fat frying, the frying oil deteriorates mainly through:",
+    "options": [
+      "Hydrolysis, oxidation and thermal polymerisation, producing free fatty acids, polar compounds and dimers",
+      "Complete conversion of triglycerides into phospholipids",
+      "An increase in the iodine value",
+      "Formation of beta-carotene"
+    ],
+    "answer": "Hydrolysis, oxidation and thermal polymerisation, producing free fatty acids, polar compounds and dimers",
+    "explanation": "Heat and moisture cause hydrolysis and oxidation, and high temperature promotes polymerisation; total polar compounds are used as an index of oil quality with a discard limit of about 25-27%."
+  },
+  {
+    "id": 85,
+    "section": "Pulse Processing and Traditional Products",
+    "question": "In the canning of low-acid foods, the 12D concept refers to:",
+    "options": [
+      "Reducing the population of Clostridium botulinum spores by twelve decimal (log) reductions",
+      "Heating the product for twelve minutes at 100 degrees C",
+      "Reducing the water activity by twelve percent",
+      "Producing twelve kilograms per square centimetre of pressure"
+    ],
+    "answer": "Reducing the population of Clostridium botulinum spores by twelve decimal (log) reductions",
+    "explanation": "A 12D process is the minimum botulinum cook, equivalent to F0 of about 3 minutes at 121 degrees C, giving an extremely low probability of surviving spores in a low-acid canned food."
+  },
+  {
+    "id": 86,
+    "section": "Pulse Processing and Traditional Products",
+    "question": "The spongy texture of dhokla is produced mainly by:",
+    "options": [
+      "Carbon dioxide from heterofermentative lactic acid bacteria during fermentation of the batter",
+      "Yeast alcoholic fermentation alone",
+      "Chemical baking powder added at the end",
+      "Steam injection during steaming"
+    ],
+    "answer": "Carbon dioxide from heterofermentative lactic acid bacteria during fermentation of the batter",
+    "explanation": "Leuconostoc and related heterofermentative lactic acid bacteria generate carbon dioxide and acids during overnight fermentation of the chickpea (or rice-urad) batter, giving a light, spongy, slightly sour product."
+  },
+  {
+    "id": 87,
+    "section": "Pulse Processing and Traditional Products",
+    "question": "The optimum conditions for idli batter fermentation are approximately:",
+    "options": [
+      "30 degrees C for 12-18 hours",
+      "10 degrees C for 4 hours",
+      "45 degrees C for 2 hours",
+      "55 degrees C for 30 minutes"
+    ],
+    "answer": "30 degrees C for 12-18 hours",
+    "explanation": "Natural fermentation of idli batter proceeds best at around 30 degrees C for 12-18 hours, when lactic acid bacteria raise acidity, leaven the batter and improve digestibility."
+  },
+  {
+    "id": 88,
+    "section": "Pulse Processing and Traditional Products",
+    "question": "Papad manufacture essentially involves:",
+    "options": [
+      "Mixing pulse flour or paste with salt and spices, sheeting into thin discs and drying, often with a resting or partial fermentation step",
+      "Extruding pulse flour at high temperature to expand it",
+      "Cooking the pulse in cans followed by retorting",
+      "Freezing the batter and slicing it"
+    ],
+    "answer": "Mixing pulse flour or paste with salt and spices, sheeting into thin discs and drying, often with a resting or partial fermentation step",
+    "explanation": "Papad is made from urad dhal flour or paste with salt, spices and sometimes rice flour, rested for flavour development, rolled into thin discs and sun or mechanically dried for long shelf life."
+  },
+  {
+    "id": 89,
+    "section": "Pulse Processing and Traditional Products",
+    "question": "Waries (Punjabi warian), a traditional Indian product, are prepared from:",
+    "options": [
+      "Fermented, spiced urad dhal paste shaped into small balls and sun dried",
+      "Roasted chickpea flour extruded into sticks",
+      "Whole soybean fermented with Rhizopus",
+      "Rice flour and jaggery cooked into a paste"
+    ],
+    "answer": "Fermented, spiced urad dhal paste shaped into small balls and sun dried",
+    "explanation": "Waries are made by soaking and grinding urad dhal, fermenting the paste with spices, shaping into small balls or rings and drying them in the sun for use in curries."
+  },
+  {
+    "id": 90,
+    "section": "Pulse Processing and Traditional Products",
+    "question": "Kinema, a traditional sticky fermented soybean product of the eastern Himalayas, is produced by:",
+    "options": [
+      "Fermentation of cooked soybean with Bacillus subtilis",
+      "Fermentation of soybean with Rhizopus oligosporus",
+      "Fermentation of soybean with Aspergillus oryzae and wheat",
+      "Inoculation with Lactobacillus plantarum only"
+    ],
+    "answer": "Fermentation of cooked soybean with Bacillus subtilis",
+    "explanation": "Kinema is an alkaline-fermented soybean food in which Bacillus subtilis dominates, producing proteolytic activity, ammonia, sticky polymers and a characteristic pungent flavour."
+  },
+  {
+    "id": 91,
+    "section": "Pulse Processing and Traditional Products",
+    "question": "Tempeh is produced by fermenting dehulled, cooked soybean with:",
+    "options": [
+      "Rhizopus oligosporus",
+      "Bacillus subtilis",
+      "Aspergillus niger",
+      "Saccharomyces cerevisiae"
+    ],
+    "answer": "Rhizopus oligosporus",
+    "explanation": "The mould Rhizopus oligosporus grows through the cotyledons as a white mycelium, binding them into a cake and hydrolysing protein, fat and phytate, which improves digestibility and texture."
+  },
+  {
+    "id": 92,
+    "section": "Pulse Processing and Traditional Products",
+    "question": "Tofu is prepared by:",
+    "options": [
+      "Coagulating hot soy milk with calcium or magnesium salts followed by pressing the curd",
+      "Extruding full-fat soy flour at high temperature",
+      "Fermenting soy milk with lactic acid bacteria for several days",
+      "Precipitating soy protein at its isoelectric point in a chemical plant"
+    ],
+    "answer": "Coagulating hot soy milk with calcium or magnesium salts followed by pressing the curd",
+    "explanation": "Hot soy milk is coagulated with calcium sulphate (or magnesium chloride), and the curd is pressed to remove whey, giving tofu with a characteristic gel structure and calcium content."
+  },
+  {
+    "id": 93,
+    "section": "Protein Concentrates, Isolates and Modified Starches",
+    "question": "Soy protein isolate is defined as having a protein content (on a moisture-free basis) of at least about:",
+    "options": [
+      "90%",
+      "70%",
+      "50%",
+      "40%"
+    ],
+    "answer": "90%",
+    "explanation": "Soy protein isolate contains about 90% protein because soluble sugars and fibre are removed during alkaline extraction and isoelectric precipitation, whereas concentrates retain about 70% protein."
+  },
+  {
+    "id": 94,
+    "section": "Protein Concentrates, Isolates and Modified Starches",
+    "question": "The isoelectric point at which the major soy proteins are precipitated during isolate manufacture is approximately:",
+    "options": [
+      "pH 4.5",
+      "pH 2.0",
+      "pH 7.0",
+      "pH 9.5"
+    ],
+    "answer": "pH 4.5",
+    "explanation": "At about pH 4.5 the net charge on soy globulins is minimal, so they aggregate and precipitate, allowing separation from soluble sugars and whey proteins."
+  },
+  {
+    "id": 95,
+    "section": "Protein Concentrates, Isolates and Modified Starches",
+    "question": "Textured vegetable protein is produced industrially by:",
+    "options": [
+      "Thermoplastic extrusion of defatted soy flour or soy protein concentrate under controlled moisture and heat",
+      "Freeze drying of soy milk",
+      "Alkaline hydrolysis followed by spray drying",
+      "Isoelectric precipitation followed by drum drying"
+    ],
+    "answer": "Thermoplastic extrusion of defatted soy flour or soy protein concentrate under controlled moisture and heat",
+    "explanation": "Extrusion aligns and re-bonds protein molecules into a fibrous, meat-like structure through heat, shear and pressure, giving texturised soy protein used as a meat extender or analogue."
+  },
+  {
+    "id": 96,
+    "section": "Protein Concentrates, Isolates and Modified Starches",
+    "question": "Acid-thinned (thin-boiling) starch is manufactured by:",
+    "options": [
+      "Partial acid hydrolysis of granular starch, which lowers viscosity while retaining granule integrity",
+      "Complete gelatinisation followed by spray drying",
+      "Cross-linking with phosphorus oxychloride",
+      "Esterification with propylene oxide"
+    ],
+    "answer": "Partial acid hydrolysis of granular starch, which lowers viscosity while retaining granule integrity",
+    "explanation": "Dilute acid hydrolyses the amorphous regions preferentially; below the gelatinisation temperature the granule remains intact, so the product gives a lower hot-paste viscosity on cooking and is used in gum confectionery."
+  },
+  {
+    "id": 97,
+    "section": "Protein Concentrates, Isolates and Modified Starches",
+    "question": "Oxidised starch for food use is prepared by treating starch with:",
+    "options": [
+      "Sodium hypochlorite under controlled alkaline conditions",
+      "Phosphorus oxychloride",
+      "Acetic anhydride",
+      "Hydrochloric acid at boiling temperature"
+    ],
+    "answer": "Sodium hypochlorite under controlled alkaline conditions",
+    "explanation": "Hypochlorite oxidation introduces carboxyl and carbonyl groups, reduces viscosity and retrogradation and improves clarity and film-forming properties; the permitted degree of oxidation is regulated."
+  },
+  {
+    "id": 98,
+    "section": "Protein Concentrates, Isolates and Modified Starches",
+    "question": "Resistant starch type 3 (RS3) is formed by:",
+    "options": [
+      "Retrogradation of gelatinised starch, especially amylose, on cooling and storage",
+      "Physical entrapment of starch inside intact cell walls",
+      "Chemical cross-linking with phosphate",
+      "Esterification with octenyl succinic anhydride"
+    ],
+    "answer": "Retrogradation of gelatinised starch, especially amylose, on cooling and storage",
+    "explanation": "RS3 is retrograded starch formed when cooked, cooled starch re-crystallises into double helices that resist amylase digestion; repeated heating and cooling increases its formation."
+  },
+  {
+    "id": 99,
+    "section": "Protein Concentrates, Isolates and Modified Starches",
+    "question": "Maltodextrins are starch hydrolysates generally defined by a dextrose equivalent (DE) of:",
+    "options": [
+      "Less than 20",
+      "20 to 40",
+      "40 to 60",
+      "More than 60"
+    ],
+    "answer": "Less than 20",
+    "explanation": "Maltodextrins have DE below 20 (glucose syrups 20-60 and dextrose above 95); low DE gives low sweetness, low hygroscopicity and good bulking and film-forming properties."
+  },
+  {
+    "id": 100,
+    "section": "Protein Concentrates, Isolates and Modified Starches",
+    "question": "Enzymatic hydrolysis of soy protein is carried out industrially to produce hydrolysates with:",
+    "options": [
+      "Increased solubility and reduced allergenicity, but increased bitterness from hydrophobic peptides",
+      "Decreased solubility and increased viscosity",
+      "Complete conversion of protein into starch",
+      "Increased antigenicity of the intact protein"
+    ],
+    "answer": "Increased solubility and reduced allergenicity, but increased bitterness from hydrophobic peptides",
+    "explanation": "Controlled proteolysis improves solubility, heat stability and foaming and reduces IgE-binding epitopes, but peptides with terminal hydrophobic residues impart bitterness, which requires careful choice of enzyme and degree of hydrolysis."
+  }
+]
